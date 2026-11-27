@@ -1,0 +1,25 @@
+{
+  "name": "VisualRobot App Store",
+  "identifier": "com.visualrobot.appstore",
+  "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
+  "apps": [
+    {
+      "name": "VisualRobot",
+      "bundleIdentifier": "com.visualrobot.smoketest",
+      "developerName": "VisualRobot",
+      "localizedDescription": "VisualRobot iPad smoke test.",
+      "iconURL": "https://raw.githubusercontent.com/altstoreio/AltStore/master/AltStore/Assets.xcassets/AppIcon.appiconset/AppIcon-60@2x.png",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-11-27",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot.ipa",
+          "size": 15389,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
