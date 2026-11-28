@@ -4,6 +4,39 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
+      "name": "VisualRobot — Latest 0.3.1",
+      "bundleIdentifier": "com.visualrobot.app",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "buildVersion": "2",
+          "date": "2026-11-28T20:11:50Z",
+          "localizedDescription": "0.3.1 — V0.4 integration preview (awaiting device tests). New Keys & Mouse panel: the input gate (core Safety Controller) in front of a simulated driver and the BT HID driver; eight fixed test actions; every input pauses for Approve / Deny / I did it manually; camera snapshot before sending and for the result check; STOP; same-process smoke test (Bluetooth, camera, network). On Windows, remove \"VisualRobot HID\" and pair again with this app; do not run the BT app at the same time.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.1-2.ipa",
+          "size": 598980,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.3.0",
+          "buildVersion": "1",
+          "date": "2026-11-28T13:30:59Z",
+          "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
+          "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.3.1",
+      "versionDate": "2026-11-28T20:11:50Z",
+      "versionDescription": "0.3.1 — V0.4 integration preview (awaiting device tests). New Keys & Mouse panel: the input gate (core Safety Controller) in front of a simulated driver and the BT HID driver; eight fixed test actions; every input pauses for Approve / Deny / I did it manually; camera snapshot before sending and for the result check; STOP; same-process smoke test (Bluetooth, camera, network). On Windows, remove \"VisualRobot HID\" and pair again with this app; do not run the BT app at the same time.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.1-2.ipa",
+      "size": 598980,
+      "subtitle": "Main app"
+    },
+    {
       "name": "VisualRobot BT (HID)",
       "bundleIdentifier": "com.visualrobot.hid",
       "developerName": "VisualRobot",
@@ -117,8 +150,8 @@
       "size": 240769
     },
     {
-      "name": "VisualRobot — Latest 0.3.0",
-      "bundleIdentifier": "com.visualrobot.app",
+      "name": "VisualRobot 0.3.0 (Build 1)",
+      "bundleIdentifier": "com.visualrobot.app.catalog.0.3.0.1",
       "developerName": "VisualRobot",
       "versions": [
         {
