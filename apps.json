@@ -4,6 +4,30 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
+      "name": "VisualRobot — Latest 0.3.0",
+      "bundleIdentifier": "com.visualrobot.app",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "1",
+          "date": "2026-11-28T13:30:59Z",
+          "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
+          "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.3.0",
+      "versionDate": "2026-11-28T13:30:59Z",
+      "versionDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
+      "size": 323816,
+      "subtitle": "Main app"
+    },
+    {
       "name": "VisualRobot Prototype — Latest 0.8.0",
       "bundleIdentifier": "com.visualrobot.smoketest",
       "developerName": "VisualRobot",
