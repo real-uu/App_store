@@ -794,6 +794,15 @@
       "iconURL": "https://raw.githubusercontent.com/altstoreio/AltStore/master/AltStore/Assets.xcassets/AppIcon.appiconset/AppIcon-60@2x.png",
       "versions": [
         {
+          "version": "0.3.0",
+          "buildVersion": "3",
+          "date": "2026-11-28T03:38:00Z",
+          "localizedDescription": "HID test 0.3.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.3.0-3.ipa",
+          "size": 66459,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "2",
           "date": "2026-11-28T03:36:13Z",
@@ -812,11 +821,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.0",
-      "versionDate": "2026-11-28T03:36:13Z",
-      "versionDescription": "HID test 0.2.0",
-      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.2.0-2.ipa",
-      "size": 60880
+      "version": "0.3.0",
+      "versionDate": "2026-11-28T03:38:00Z",
+      "versionDescription": "HID test 0.3.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.3.0-3.ipa",
+      "size": 66459
     }
   ],
   "news": []
