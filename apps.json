@@ -4,10 +4,19 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
-      "name": "VisualRobot — Latest 0.3.6",
+      "name": "VisualRobot — Latest 0.3.7",
       "bundleIdentifier": "com.visualrobot.app",
       "developerName": "VisualRobot",
       "versions": [
+        {
+          "version": "0.3.7",
+          "buildVersion": "8",
+          "date": "2026-11-28T23:44:31Z",
+          "localizedDescription": "0.3.7 beta — V0.4 acceptance build (awaiting device test). Fixes the 0.3.6 test: after Approve the task stopped with a wrong \"time limit\" message although the step was sent; the loop now waits for each step's real outcome. Approve now also arms the driver when needed (the arm is still your tap), so steps are not lost to auto-disarm between approvals. The \"Simulate (no hardware)\" button is hidden for keyboard/mouse plans.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.7-8.ipa",
+          "size": 678596,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.6",
           "buildVersion": "7",
@@ -69,6 +78,30 @@
           "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
           "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
           "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.3.7",
+      "versionDate": "2026-11-28T23:44:31Z",
+      "versionDescription": "0.3.7 beta — V0.4 acceptance build (awaiting device test). Fixes the 0.3.6 test: after Approve the task stopped with a wrong \"time limit\" message although the step was sent; the loop now waits for each step's real outcome. Approve now also arms the driver when needed (the arm is still your tap), so steps are not lost to auto-disarm between approvals. The \"Simulate (no hardware)\" button is hidden for keyboard/mouse plans.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.7-8.ipa",
+      "size": 678596,
+      "subtitle": "Main app"
+    },
+    {
+      "name": "VisualRobot 0.3.6 (Build 7)",
+      "bundleIdentifier": "com.visualrobot.app.catalog.0.3.6.7",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.3.6",
+          "buildVersion": "7",
+          "date": "2026-11-28T23:33:32Z",
+          "localizedDescription": "0.3.6 beta — V0.4 acceptance build (awaiting device test). Fixes the 0.3.5 test: the model left out the key of a key combination. Step parameters now come as one typed object per step type with its required fields, the instruction carries example steps generated from the app code, and a round with invalid steps is no longer the end of the task: nothing is sent, the reason goes back to the model and it re-plans within the round limit. Otherwise as 0.3.5.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.6-7.ipa",
+          "size": 673443,
           "minOSVersion": "17.0"
         }
       ],
