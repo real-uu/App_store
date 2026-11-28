@@ -4,10 +4,19 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
-      "name": "VisualRobot — Latest 0.3.3",
+      "name": "VisualRobot — Latest 0.3.4",
       "bundleIdentifier": "com.visualrobot.app",
       "developerName": "VisualRobot",
       "versions": [
+        {
+          "version": "0.3.4",
+          "buildVersion": "5",
+          "date": "2026-11-28T22:25:52Z",
+          "localizedDescription": "0.3.4 beta — V0.4 acceptance build (awaiting device test). Cloud task steps go to the driver selected in Keys & Mouse, including Bluetooth HID to the real computer; every step still pauses for your approval. Each round can hold 1 to 3 steps, approved one by one; tasks stop at 15 rounds, 15 minutes or 200k tokens (configurable). The planner prefers keyboard shortcuts. Pointer moves about 600 counts/s (300/s while dragging). Icon buttons in the top bar. Clearer messages for invalid model steps.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.4-5.ipa",
+          "size": 650891,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.3",
           "buildVersion": "4",
@@ -42,6 +51,30 @@
           "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
           "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
           "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.3.4",
+      "versionDate": "2026-11-28T22:25:52Z",
+      "versionDescription": "0.3.4 beta — V0.4 acceptance build (awaiting device test). Cloud task steps go to the driver selected in Keys & Mouse, including Bluetooth HID to the real computer; every step still pauses for your approval. Each round can hold 1 to 3 steps, approved one by one; tasks stop at 15 rounds, 15 minutes or 200k tokens (configurable). The planner prefers keyboard shortcuts. Pointer moves about 600 counts/s (300/s while dragging). Icon buttons in the top bar. Clearer messages for invalid model steps.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.4-5.ipa",
+      "size": 650891,
+      "subtitle": "Main app"
+    },
+    {
+      "name": "VisualRobot 0.3.3 (Build 4)",
+      "bundleIdentifier": "com.visualrobot.app.catalog.0.3.3.4",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.3.3",
+          "buildVersion": "4",
+          "date": "2026-11-28T21:52:19Z",
+          "localizedDescription": "0.3.3 — Cloud task loop through the input gate, slower pointer moves, drag test (awaiting device tests). The cloud model can now propose keyboard/mouse steps; each step goes through the input gate on the simulated driver only and pauses for Approve / Deny / I did it manually in the chat panel. Pointer moves are half as fast (about 400 counts/s, 200/s while dragging). Keys & Mouse has three drag steps: press left, move right 200, release left.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.3-4.ipa",
+          "size": 634408,
           "minOSVersion": "17.0"
         }
       ],
