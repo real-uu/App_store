@@ -8,5 +8,5 @@ SideStore / AltStore source for VisualRobot: `https://raw.githubusercontent.com/
 | VisualRobot BT (HID) | `com.visualrobot.hid` | Bluetooth HID track (BT 0.x) |
 | VisualRobot Prototype … | `com.visualrobot.smoketest` | Archived prototype 0.1.0–0.8.0, kept for rollback |
 
-Every published version stays listed so any build can be reinstalled. Files are written by the
+Every published version stays listed so any build can be reinstalled. Prototype packages live in `trash/`. Files are written by the
 publishing workflows of the private VisualRobot repository.
