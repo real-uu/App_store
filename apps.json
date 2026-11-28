@@ -4,10 +4,19 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
-      "name": "VisualRobot — Latest 0.3.1",
+      "name": "VisualRobot — Latest 0.3.2",
       "bundleIdentifier": "com.visualrobot.app",
       "developerName": "VisualRobot",
       "versions": [
+        {
+          "version": "0.3.2",
+          "buildVersion": "3",
+          "date": "2026-11-28T20:57:59Z",
+          "localizedDescription": "0.3.2 — Smoother, slower pointer moves and selectable auto-disarm (awaiting device tests). Relative moves are now sent as small steps every 10 ms (about 800 counts/s, about 400 counts/s while a button is held for dragging), so the pointer no longer jumps. The Keys & Mouse panel can set auto-disarm to 30 s, 2 min or 5 min (back to 30 s on every launch). No pairing change.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.2-3.ipa",
+          "size": 606276,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.1",
           "buildVersion": "2",
@@ -24,6 +33,30 @@
           "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
           "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
           "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.3.2",
+      "versionDate": "2026-11-28T20:57:59Z",
+      "versionDescription": "0.3.2 — Smoother, slower pointer moves and selectable auto-disarm (awaiting device tests). Relative moves are now sent as small steps every 10 ms (about 800 counts/s, about 400 counts/s while a button is held for dragging), so the pointer no longer jumps. The Keys & Mouse panel can set auto-disarm to 30 s, 2 min or 5 min (back to 30 s on every launch). No pairing change.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.2-3.ipa",
+      "size": 606276,
+      "subtitle": "Main app"
+    },
+    {
+      "name": "VisualRobot 0.3.1 (Build 2)",
+      "bundleIdentifier": "com.visualrobot.app.catalog.0.3.1.2",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "buildVersion": "2",
+          "date": "2026-11-28T20:11:50Z",
+          "localizedDescription": "0.3.1 — V0.4 integration preview (awaiting device tests). New Keys & Mouse panel: the input gate (core Safety Controller) in front of a simulated driver and the BT HID driver; eight fixed test actions; every input pauses for Approve / Deny / I did it manually; camera snapshot before sending and for the result check; STOP; same-process smoke test (Bluetooth, camera, network). On Windows, remove \"VisualRobot HID\" and pair again with this app; do not run the BT app at the same time.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.1-2.ipa",
+          "size": 598980,
           "minOSVersion": "17.0"
         }
       ],
