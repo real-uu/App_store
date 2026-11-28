@@ -4,12 +4,21 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
-      "name": "VisualRobot — Latest 0.3.4",
+      "name": "VisualRobot — Latest 0.3.5",
       "bundleIdentifier": "com.visualrobot.smoketest",
       "developerName": "VisualRobot",
       "localizedDescription": "VisualRobot iPad vision prototype.",
       "iconURL": "https://raw.githubusercontent.com/altstoreio/AltStore/master/AltStore/Assets.xcassets/AppIcon.appiconset/AppIcon-60@2x.png",
       "versions": [
+        {
+          "version": "0.3.5",
+          "buildVersion": "13",
+          "date": "2026-11-28T01:39:13Z",
+          "localizedDescription": "VisualRobot vision prototype 0.3.5",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-0.3.5-13.ipa",
+          "size": 168354,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.4",
           "buildVersion": "12",
@@ -117,6 +126,30 @@
           "size": 15389,
           "minOSVersion": "17.0",
           "localizedDescription": "VisualRobot vision prototype 0.1.0"
+        }
+      ],
+      "version": "0.3.5",
+      "versionDate": "2026-11-28T01:39:13Z",
+      "versionDescription": "VisualRobot vision prototype 0.3.5",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-0.3.5-13.ipa",
+      "size": 168354,
+      "subtitle": "iPad vision prototype"
+    },
+    {
+      "name": "VisualRobot 0.3.4 (Build 12)",
+      "bundleIdentifier": "com.visualrobot.smoketest.catalog.0.3.4.12",
+      "developerName": "VisualRobot",
+      "localizedDescription": "VisualRobot iPad vision prototype.",
+      "iconURL": "https://raw.githubusercontent.com/altstoreio/AltStore/master/AltStore/Assets.xcassets/AppIcon.appiconset/AppIcon-60@2x.png",
+      "versions": [
+        {
+          "version": "0.3.4",
+          "buildVersion": "12",
+          "date": "2026-11-28T01:26:08Z",
+          "localizedDescription": "VisualRobot vision prototype 0.3.4",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-0.3.4-12.ipa",
+          "size": 167645,
+          "minOSVersion": "17.0"
         }
       ],
       "version": "0.3.4",
