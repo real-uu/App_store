@@ -785,6 +785,29 @@
       "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot.ipa",
       "size": 15389,
       "subtitle": "iPad vision prototype"
+    },
+    {
+      "name": "VisualRobot HID",
+      "bundleIdentifier": "com.visualrobot.hid",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/altstoreio/AltStore/master/AltStore/Assets.xcassets/AppIcon.appiconset/AppIcon-60@2x.png",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-11-28T03:33:37Z",
+          "localizedDescription": "HID test 0.1.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.1.0-1.ipa",
+          "size": 44246,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-11-28T03:33:37Z",
+      "versionDescription": "HID test 0.1.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.1.0-1.ipa",
+      "size": 44246
     }
   ],
   "news": []
