@@ -812,6 +812,15 @@
           "minOSVersion": "17.0"
         },
         {
+          "version": "0.5.0",
+          "buildVersion": "5",
+          "date": "2026-11-28T03:39:42Z",
+          "localizedDescription": "HID test 0.5.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.5.0-5.ipa",
+          "size": 75995,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "4",
           "date": "2026-11-28T03:38:44Z",
