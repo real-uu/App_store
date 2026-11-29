@@ -4,10 +4,19 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
-      "name": "VisualRobot — Latest 0.4.0",
+      "name": "VisualRobot — Latest 0.5.0",
       "bundleIdentifier": "com.visualrobot.app",
       "developerName": "VisualRobot",
       "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "12",
+          "date": "2026-11-29T19:54:13Z",
+          "localizedDescription": "0.5.0 beta — test build: screen calibration (V0.5). The first task after launch calibrates by itself: the app moves the mouse pointer to five points (pointer moves only, no approval needed, decision P5; STOP still works), finds the screen whose pointer moved even when other screens are in view, straightens it, and fits a pointer correction (limit 3%). The model then sees only the straightened screen. Later tasks calibrate again only when the camera view changed. Two failed clicks on the same target calibrate again, and after two calibrations two more failures end the task with the measured offsets. Keys & Mouse has Recalibrate and Clear.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.5.0-12.ipa",
+          "size": 792136,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.0",
           "buildVersion": "11",
@@ -105,6 +114,30 @@
           "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
           "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
           "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.5.0",
+      "versionDate": "2026-11-29T19:54:13Z",
+      "versionDescription": "0.5.0 beta — test build: screen calibration (V0.5). The first task after launch calibrates by itself: the app moves the mouse pointer to five points (pointer moves only, no approval needed, decision P5; STOP still works), finds the screen whose pointer moved even when other screens are in view, straightens it, and fits a pointer correction (limit 3%). The model then sees only the straightened screen. Later tasks calibrate again only when the camera view changed. Two failed clicks on the same target calibrate again, and after two calibrations two more failures end the task with the measured offsets. Keys & Mouse has Recalibrate and Clear.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.5.0-12.ipa",
+      "size": 792136,
+      "subtitle": "Main app"
+    },
+    {
+      "name": "VisualRobot 0.4.0 (Build 11)",
+      "bundleIdentifier": "com.visualrobot.app.catalog.0.4.0.11",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "11",
+          "date": "2026-11-29T15:48:45Z",
+          "localizedDescription": "0.4.0 — V0.4 milestone: BT HID integrated. The cloud planner works through the input gate and the Bluetooth keyboard/mouse with your approval per round (higher-risk steps one by one), task-level arm, round/time/token limits, a capability manifest and runtime state in every request, and checked, re-planned steps. The V0.4 acceptance task (open a browser, search msn, reach the results page) passed on 2026-11-28. Same code as 0.3.9 beta; only the version changed. Pointer clicks are approximate until screen calibration (V0.5).",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.4.0-11.ipa",
+          "size": 700622,
           "minOSVersion": "17.0"
         }
       ],
