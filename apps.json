@@ -4,10 +4,19 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
-      "name": "VisualRobot — Latest 0.3.7",
+      "name": "VisualRobot — Latest 0.3.8",
       "bundleIdentifier": "com.visualrobot.app",
       "developerName": "VisualRobot",
       "versions": [
+        {
+          "version": "0.3.8",
+          "buildVersion": "9",
+          "date": "2026-11-29T00:06:18Z",
+          "localizedDescription": "0.3.8 beta — test build after the V0.4 acceptance test (awaiting device test; 0.4.0 not released yet). One approval per round: a card lists the round's steps and one Approve runs them; higher-risk, close-type or remote steps still ask on their own. Start Task arms the driver for the whole task and the arm is released when the task ends, stops or fails; STOP still disarms at once. Token limit 500k per task; reaching it pauses with a Continue (+250k) button; the log shows tokens per round. Chinese input method: the planner can tap shift alone and is told to check the taskbar indicator before typing.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.8-9.ipa",
+          "size": 698882,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.3.7",
           "buildVersion": "8",
@@ -78,6 +87,30 @@
           "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
           "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
           "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.3.8",
+      "versionDate": "2026-11-29T00:06:18Z",
+      "versionDescription": "0.3.8 beta — test build after the V0.4 acceptance test (awaiting device test; 0.4.0 not released yet). One approval per round: a card lists the round's steps and one Approve runs them; higher-risk, close-type or remote steps still ask on their own. Start Task arms the driver for the whole task and the arm is released when the task ends, stops or fails; STOP still disarms at once. Token limit 500k per task; reaching it pauses with a Continue (+250k) button; the log shows tokens per round. Chinese input method: the planner can tap shift alone and is told to check the taskbar indicator before typing.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.8-9.ipa",
+      "size": 698882,
+      "subtitle": "Main app"
+    },
+    {
+      "name": "VisualRobot 0.3.7 (Build 8)",
+      "bundleIdentifier": "com.visualrobot.app.catalog.0.3.7.8",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.3.7",
+          "buildVersion": "8",
+          "date": "2026-11-28T23:44:31Z",
+          "localizedDescription": "0.3.7 beta — V0.4 acceptance build (awaiting device test). Fixes the 0.3.6 test: after Approve the task stopped with a wrong \"time limit\" message although the step was sent; the loop now waits for each step's real outcome. Approve now also arms the driver when needed (the arm is still your tap), so steps are not lost to auto-disarm between approvals. The \"Simulate (no hardware)\" button is hidden for keyboard/mouse plans.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.7-8.ipa",
+          "size": 678596,
           "minOSVersion": "17.0"
         }
       ],
