@@ -4,10 +4,19 @@
   "sourceURL": "https://raw.githubusercontent.com/real-uu/App_store/main/apps.json",
   "apps": [
     {
-      "name": "VisualRobot — Latest 0.4.1",
+      "name": "VisualRobot — Latest 0.4.2",
       "bundleIdentifier": "com.visualrobot.app",
       "developerName": "VisualRobot",
       "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "14",
+          "date": "2026-11-29T20:32:21Z",
+          "localizedDescription": "0.4.2 beta — calibration test build. Fixes for the 0.4.1 test, where the pointer at the two top probe points was located in the lower part of the screen: the app now waits 0.5 s before and 2 s after every calibration pointer move before taking the photo (was 0.15 s and 0.6 s), and asks the model for the pointer one image at a time instead of five images in one request. The log shows, for each probe, where the pointer was sent and where it was seen.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.4.2-14.ipa",
+          "size": 792907,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.1",
           "buildVersion": "13",
@@ -114,6 +123,30 @@
           "localizedDescription": "0.3.0 — first build of the VisualRobot main app (milestones V0.1–V0.3, awaiting device tests). Same features as prototype 0.8.0: camera snapshot, cloud vision with API key profiles, local safety layer on a virtual device. Code reorganized into modules. New app container: export API profiles from the prototype (API Settings → Backup) and import them here.",
           "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.3.0-1.ipa",
           "size": 323816,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "localizedDescription": "VisualRobot main app. Versions follow PROJECT_MASTER §12.2 milestones.",
+      "version": "0.4.2",
+      "versionDate": "2026-11-29T20:32:21Z",
+      "versionDescription": "0.4.2 beta — calibration test build. Fixes for the 0.4.1 test, where the pointer at the two top probe points was located in the lower part of the screen: the app now waits 0.5 s before and 2 s after every calibration pointer move before taking the photo (was 0.15 s and 0.6 s), and asks the model for the pointer one image at a time instead of five images in one request. The log shows, for each probe, where the pointer was sent and where it was seen.",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.4.2-14.ipa",
+      "size": 792907,
+      "subtitle": "Main app"
+    },
+    {
+      "name": "VisualRobot 0.4.1 (Build 13)",
+      "bundleIdentifier": "com.visualrobot.app.catalog.0.4.1.13",
+      "developerName": "VisualRobot",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "buildVersion": "13",
+          "date": "2026-11-29T20:00:34Z",
+          "localizedDescription": "0.4.1 beta — test build for V0.5 screen calibration (replaces 0.5.0 (12), withdrawn: V0.5 test builds ship as 0.4.x until the V0.5 acceptance; same code). The first task after launch calibrates by itself: the app moves the mouse pointer to five points (pointer moves only, no approval needed, decision P5; STOP still works), finds the screen whose pointer moved even when other screens are in view, straightens it, and fits a pointer correction (limit 3%). The model then sees only the straightened screen. Later tasks calibrate again only when the camera view changed. Two failed clicks on the same target calibrate again, and after two calibrations two more failures end the task with the measured offsets. Keys & Mouse has Recalibrate and Clear.",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-app-0.4.1-13.ipa",
+          "size": 792138,
           "minOSVersion": "17.0"
         }
       ],
