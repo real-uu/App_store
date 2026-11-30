@@ -546,6 +546,75 @@
       "size": 240769
     },
     {
+      "name": "VisualRobot BT 0.9.0 (Build 12)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.9.0.12",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "12",
+          "date": "2026-11-28T15:01:53Z",
+          "localizedDescription": "HID test 0.9.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.9.0-12.ipa",
+          "size": 214284,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.9.0",
+      "versionDate": "2026-11-28T15:01:53Z",
+      "versionDescription": "HID test 0.9.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.9.0-12.ipa",
+      "size": 214284
+    },
+    {
+      "name": "VisualRobot BT 0.8.3 (Build 11)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.8.3.11",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.8.3",
+          "buildVersion": "11",
+          "date": "2026-11-28T14:44:28Z",
+          "localizedDescription": "HID test 0.8.3",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.8.3-11.ipa",
+          "size": 134706,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.8.3",
+      "versionDate": "2026-11-28T14:44:28Z",
+      "versionDescription": "HID test 0.8.3",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.8.3-11.ipa",
+      "size": 134706
+    },
+    {
+      "name": "VisualRobot BT 0.8.2 (Build 10)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.8.2.10",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.8.2",
+          "buildVersion": "10",
+          "date": "2026-11-28T14:34:20Z",
+          "localizedDescription": "HID test 0.8.2",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.8.2-10.ipa",
+          "size": 132388,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.8.2",
+      "versionDate": "2026-11-28T14:34:20Z",
+      "versionDescription": "HID test 0.8.2",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.8.2-10.ipa",
+      "size": 132388
+    },
+    {
       "name": "VisualRobot 0.3.0 (Build 1)",
       "bundleIdentifier": "com.visualrobot.app.catalog.0.3.0.1",
       "developerName": "VisualRobot",
@@ -808,6 +877,167 @@
       "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/trash/VisualRobot-0.8.0-25.ipa",
       "size": 330504,
       "subtitle": "Archived prototype"
+    },
+    {
+      "name": "VisualRobot BT 0.5.0 (Build 5)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.5.0.5",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "5",
+          "date": "2026-11-28T03:39:42Z",
+          "localizedDescription": "HID test 0.5.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.5.0-5.ipa",
+          "size": 75995,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.5.0",
+      "versionDate": "2026-11-28T03:39:42Z",
+      "versionDescription": "HID test 0.5.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.5.0-5.ipa",
+      "size": 75995
+    },
+    {
+      "name": "VisualRobot BT 0.7.0 (Build 7)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.7.0.7",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "7",
+          "date": "2026-11-28T03:39:34Z",
+          "localizedDescription": "HID test 0.7.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.7.0-7.ipa",
+          "size": 81832,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.7.0",
+      "versionDate": "2026-11-28T03:39:34Z",
+      "versionDescription": "HID test 0.7.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.7.0-7.ipa",
+      "size": 81832
+    },
+    {
+      "name": "VisualRobot BT 0.6.0 (Build 6)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.6.0.6",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "6",
+          "date": "2026-11-28T03:39:30Z",
+          "localizedDescription": "HID test 0.6.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.6.0-6.ipa",
+          "size": 80637,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.6.0",
+      "versionDate": "2026-11-28T03:39:30Z",
+      "versionDescription": "HID test 0.6.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.6.0-6.ipa",
+      "size": 80637
+    },
+    {
+      "name": "VisualRobot BT 0.4.0 (Build 4)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.4.0.4",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "4",
+          "date": "2026-11-28T03:38:44Z",
+          "localizedDescription": "HID test 0.4.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.4.0-4.ipa",
+          "size": 74707,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.4.0",
+      "versionDate": "2026-11-28T03:38:44Z",
+      "versionDescription": "HID test 0.4.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.4.0-4.ipa",
+      "size": 74707
+    },
+    {
+      "name": "VisualRobot BT 0.3.0 (Build 3)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.3.0.3",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "3",
+          "date": "2026-11-28T03:38:00Z",
+          "localizedDescription": "HID test 0.3.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.3.0-3.ipa",
+          "size": 66459,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.3.0",
+      "versionDate": "2026-11-28T03:38:00Z",
+      "versionDescription": "HID test 0.3.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.3.0-3.ipa",
+      "size": 66459
+    },
+    {
+      "name": "VisualRobot BT 0.2.0 (Build 2)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.2.0.2",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-11-28T03:36:13Z",
+          "localizedDescription": "HID test 0.2.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.2.0-2.ipa",
+          "size": 60880,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-11-28T03:36:13Z",
+      "versionDescription": "HID test 0.2.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.2.0-2.ipa",
+      "size": 60880
+    },
+    {
+      "name": "VisualRobot BT 0.1.0 (Build 1)",
+      "bundleIdentifier": "com.visualrobot.hid.catalog.0.1.0.1",
+      "developerName": "VisualRobot",
+      "localizedDescription": "Independent Windows HID test",
+      "iconURL": "https://raw.githubusercontent.com/real-uu/App_store/main/icons/visualrobot-app.png",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-11-28T03:33:37Z",
+          "localizedDescription": "HID test 0.1.0",
+          "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.1.0-1.ipa",
+          "size": 44246,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-11-28T03:33:37Z",
+      "versionDescription": "HID test 0.1.0",
+      "downloadURL": "https://raw.githubusercontent.com/real-uu/App_store/main/VisualRobot-HID-0.1.0-1.ipa",
+      "size": 44246
     },
     {
       "name": "VisualRobot Prototype 0.7.0 (Build 24)",
